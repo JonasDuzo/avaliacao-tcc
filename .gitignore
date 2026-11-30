@@ -1,0 +1,6 @@
+# Banco de dados e sessões (contêm as notas)
+/dados/*
+!/dados/.htaccess
+
+# Configuração local de ferramentas
+/.claude/

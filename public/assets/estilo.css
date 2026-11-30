@@ -1,0 +1,70 @@
+.cartao-login {
+    max-width: 400px;
+}
+
+.botao-grupo {
+    padding-top: .75rem;
+    padding-bottom: .5rem;
+}
+
+/* Botões de nota: 6 por linha no celular, 11 em linha em telas maiores. */
+.escala {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: .5rem;
+}
+
+.escala .btn {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 0;
+    padding-right: 0;
+    font-weight: 600;
+}
+
+@media (min-width: 768px) {
+    .escala {
+        grid-template-columns: repeat(11, 1fr);
+    }
+}
+
+/* Em telas de toque, o botão não deve parecer marcado depois que o dedo sai. */
+@media (hover: none) {
+    .escala .btn-check:not(:checked) + .btn:hover {
+        color: var(--bs-primary);
+        background-color: transparent;
+    }
+}
+
+.pergunta {
+    scroll-margin-top: 1rem;
+    scroll-margin-bottom: 6rem;
+}
+
+.pergunta legend {
+    float: left;
+    width: 100%;
+}
+
+.pergunta legend + * {
+    clear: left;
+}
+
+.pergunta.pendente {
+    box-shadow: 0 0 0 2px var(--bs-danger) !important;
+}
+
+/* Espaço para a barra fixa não cobrir a última pergunta. */
+.pagina-avaliacao {
+    padding-bottom: 6rem !important;
+}
+
+.barra-salvar {
+    padding-bottom: env(safe-area-inset-bottom);
+}
+
+.tabela-medias abbr {
+    text-decoration: none;
+}

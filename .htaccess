@@ -1,0 +1,3 @@
+Options -Indexes
+# Impede o acesso pela web ao repositório Git.
+RedirectMatch 404 /\.git
